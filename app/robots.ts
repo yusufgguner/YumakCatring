@@ -6,6 +6,8 @@ import { site } from "@/config/site";
  * Marka görünürlüğü AI arama sonuçlarında (AI Overviews, ChatGPT, Perplexity)
  * artık organik trafiğin bir parçası; engellemek görünürlüğü kesmek olur.
  */
+export const dynamic = "force-static";
+
 export default function robots(): MetadataRoute.Robots {
   return {
     rules: [

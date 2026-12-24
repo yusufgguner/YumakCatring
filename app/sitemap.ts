@@ -6,6 +6,8 @@ import { services } from "@/constants/services";
  * Dinamik sitemap — hizmet listesi değiştiğinde otomatik güncellenir.
  * Elle bakım gerektiren statik XML dosyası tutmuyoruz.
  */
+export const dynamic = "force-static";
+
 export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date();
 
